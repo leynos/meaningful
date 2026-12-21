@@ -71,7 +71,7 @@ all: check-python-sources build check-fmt lint typecheck test
 build: ## Build virtual-env and install deps
 	$(UV_ENV) $(UV_GATE) prepare --group dev
 
-build-release: ## Build artefacts (sdist & wheel)
+build-release: build ## Build artefacts (sdist & wheel)
 	$(UV_ENV) $(UV_GATE) run -- python -m build --sdist --wheel
 
 clean: ## Remove build artefacts
