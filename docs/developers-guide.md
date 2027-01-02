@@ -136,3 +136,10 @@ the Python targets and from the duplication gate. A `uv` that reports only
 online by the helper: warm the cache once with `uv tool run` on that source.
 The helper was verified here with uv 0.13.7, which names the offline reason for
 a cold cache; an older uv needs that warm-up before the first `make` run.
+
+## Mutation testing
+
+`.github/workflows/mutation-testing.yml` runs mutmut daily over what changed,
+and over everything when started by hand, through the shared `shared-actions`
+workflow. It is informational: a surviving mutant points at a test gap and
+blocks nothing.
