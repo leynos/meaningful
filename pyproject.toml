@@ -344,3 +344,6 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["meaningful"]
 
+[tool.mutmut]
+source_paths = ["meaningful/"]
+pytest_add_cli_args_test_selection = ["tests/"]
